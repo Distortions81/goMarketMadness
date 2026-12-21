@@ -18,7 +18,7 @@ func (stock stockData) showTrend() string {
 func (game *gameData) showStockPrices() {
 	printfLn("")
 	for _, stock := range game.Stocks {
-		printfLn(stock.showTrend())
+		printfLn("%s", stock.showTrend())
 	}
 }
 

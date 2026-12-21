@@ -20,7 +20,7 @@ func EnterKey(game *gameData, input string) {
 	if input == "" {
 		input = "Press enter to continue."
 	}
-	printfLn(input)
+	printfLn("%s", input)
 
 	game.showCursor = true
 	defer func() { game.showCursor = false }()
